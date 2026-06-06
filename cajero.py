@@ -36,3 +36,22 @@ class Cajero:
             print("3. Retirar")
             print("4. Salir")
             
+            opcion = input("Seleccione una opción: ")
+            
+            if opcion == "1":
+                self.consultar_saldo()
+            elif opcion == "2":
+                self.depositar()
+            elif opcion == "3":
+                self.retirar()
+            elif opcion == "4":
+                print("Gracias por usar el cajero.")
+                break
+            else:
+                print("Opción no válida.")
+
+# Crear objeto
+cliente = Cajero("Alex", 500000)
+
+# Ejecutar programa
+cliente.menu()
